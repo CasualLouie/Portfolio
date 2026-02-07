@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Louie Theyer — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="logo">Louie<span>Theyer</span></div>
+    <nav>
+        <a href="#projects" data-target="projects">Work</a>
+        <a href="#contact" data-target="contact">Contact</a>
+    </nav>
+  </header>
+
+<section class="intro">
+  <div class="hero">
+    <h1>Louie <span> Theyer</span><br>My passions:</h1>
+    <p>Developing Unique Code • Perfecting my work</p>
+    <button onclick="scrollToSection('projects')">View my work</button>
+  </div>
+
+  <div id="about" class="about">
+    <h2>About</h2>
+    <p>
+        I Design and Develop code, mainly in python 
+
+    </p>
+  </div>
+</section>
+
+  <section id="projects" class="section fade">
+    <h2>Selected Work</h2>
+
+    <div class="projects">
+      <div class="project-card">
+        <h3>Luxury Brand Website</h3>
+        <p>High-end marketing site with smooth animations.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Creative Portfolio</h3>
+        <p>Minimal, typography-driven experience.</p>
+      </div>
+
+      <div class="project-card">
+        <h3>Premium Web App</h3>
+        <p>Performance-focused, elegant UI.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section fade">
+    <h2>Contact</h2>
+    <p class="contact-text">
+      Available for select projects<br>
+      <span>youremail@example.com</span>
+    </p>
+  </section>
+
+  <footer>
+    © 2026 Your Name
+  </footer>
+
+  <script src="/static/JavaScript.js"></script>
+</body>
+</html>
